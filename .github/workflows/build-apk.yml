@@ -6,7 +6,7 @@ on:
   push:
     paths:
       - 'HIGHWAY_RUSH_ANDROID_PROJECT.zip'
-      - '.github/workflows/build-apk.yml'
+      
 
 jobs:
   build:
